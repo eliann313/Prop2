@@ -99,7 +99,7 @@ jobs:
       # cambia es quién decide, y para LCP la decisión la toma una persona mirando el número.
       - name: Medir home y listado
         if: steps.bypass.outputs.hay == 'true'
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             ${{ github.event.deployment_status.environment_url }}
